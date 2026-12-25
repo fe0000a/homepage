@@ -5,4 +5,5 @@ const works = [
     { file: "004.png", title: "狭間の白昼夢", tags: ["イラスト"] },
     { file: "005.mp4", title: "あの日の冬景色 - ピアノロールビュー", tags: ["音楽"] },
     { file: "006.gif", title: "誰も来ない停留所にて", tags: ["ドット絵","アニメーション"] },
+    { file: "007.png", title: "記憶の中の原郷", tags: ["ドット絵"] },
 ];
