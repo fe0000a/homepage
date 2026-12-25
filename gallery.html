@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>々の倉庫｜ギャラリー</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="nav">
+        <a href="index.html">ホーム</a>
+        <a href="gallery.html" aria-current="page">ギャラリー</a>
+    </nav>
+
+    <main class="gallery">
+        <h1>ギャラリー</h1>
+        <div class="filters" id="filters"></div>
+        <div class="grid" id="grid"></div>
+    </main>
+
+    <dialog class="viewer" id="viewer">
+        <div class="media"></div>
+        <p></p>
+        <div class="controls">
+            <button id="prev">前へ</button>
+            <button id="close">閉じる</button>
+            <button id="next">次へ</button>
+        </div>
+    </dialog>
+
+    <script src="js/gallery-data.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
