@@ -7,6 +7,6 @@ const works = [
     { file: "006.gif", title: "誰も来ない停留所にて", tags: ["ドット絵","アニメーション"] },
     { file: "007.png", title: "記憶の中の原郷", tags: ["ドット絵"] },
     { file: "008.png", title: "帰りの無人駅 - MV用ドット絵", tags: ["ドット絵"] },
-    { file: "009.png", title: "帰りの無人駅 - ピアノロールビュー", tags: ["音楽"] },
+    { file: "009.mp4", title: "帰りの無人駅 - ピアノロールビュー", tags: ["音楽"] },
     { file: "010.png", title: "透明なままに一輪の花", tags: ["イラスト"] },
 ];
