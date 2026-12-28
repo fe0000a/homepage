@@ -11,9 +11,11 @@ const isVideo = work => /\.(mp4|webm)$/i.test(work.file);
 
 function createMedia(work, large) {
     const video = isVideo(work);
-    const el = document.createElement(video ? "video" : "img");
-    const src = `image/gallery/${work.file}`;
-    if (video) {
+    const useThumb = video && !large && Boolean(work.thumb); // 一覧でサムネイル指定がある動画
+    const el = document.createElement(video && !useThumb ? "video" : "img");
+    const src = `image/gallery/${useThumb ? work.thumb : work.file}`;
+
+    if (video && !useThumb) {
         el.src = large ? src : src + "#t=0.1";
         el.preload = "metadata";
         el.playsInline = true;
