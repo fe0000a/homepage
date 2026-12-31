@@ -10,8 +10,8 @@ const works = [
     { file: "009.mp4", title: "帰りの無人駅 - ピアノロールビュー", tags: ["音楽"] },
     { file: "010.png", title: "透明なままに一輪の花", tags: ["イラスト"] },
     { file: "011.mp4", thumb: "011T.png" , title: "弋" , tags: ["音楽"] },
-    { file: "012.gif", title: "退廃した遺跡に居ます", tags: ["ドット絵","アニメーション"] },
-    { file: "013.gif", title: "青空に居てもまだ空を見る", tags: ["イラスト"] },
+    { file: "012.gif", title: "青空に居てもまだ空を見る", tags: ["イラスト"] },
+    { file: "013.gif", title: "退廃した遺跡に居ます", tags: ["ドット絵","アニメーション"] },
     { file: "014.gif", title: "朱を前に願う", tags: ["ドット絵","アニメーション"] },
     { file: "015.mp4", title: "瑞兆", tags: ["音楽"] },
 ];
